@@ -1,0 +1,33 @@
+
+    Directory: D:\dev\bandavarandas\public\img\images\Arikeme Noise III
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          16/02/2026    16:14        5119922 ArikemenoiseIII-03602.jpg
+-a---          16/02/2026    16:14       10217664 ArikemenoiseIII-03604.jpg
+-a---          16/02/2026    16:14        3211943 ArikemenoiseIII-03606.jpg
+-a---          16/02/2026    16:14        6042881 ArikemenoiseIII-03607.jpg
+-a---          16/02/2026    16:14       14797477 ArikemenoiseIII-03609.jpg
+-a---          16/02/2026    16:14        3502904 ArikemenoiseIII-03612.jpg
+-a---          16/02/2026    16:14        8735897 ArikemenoiseIII-03613.jpg
+-a---          16/02/2026    16:14       10720536 ArikemenoiseIII-03622.jpg
+-a---          16/02/2026    16:14        9215685 ArikemenoiseIII-03625.jpg
+-a---          16/02/2026    16:14        5733523 ArikemenoiseIII-03626.jpg
+-a---          16/02/2026    16:14       11480817 ArikemenoiseIII-03631.jpg
+-a---          16/02/2026    16:14        6629891 ArikemenoiseIII-03637.jpg
+-a---          16/02/2026    16:14       11957019 ArikemenoiseIII-03638.jpg
+-a---          16/02/2026    16:14       19977132 ArikemenoiseIII-03647.jpg
+-a---          16/02/2026    16:14       20802570 ArikemenoiseIII-03648.jpg
+-a---          16/02/2026    16:14       15819121 ArikemenoiseIII-03660.jpg
+-a---          16/02/2026    16:14       14015665 ArikemenoiseIII-03669.jpg
+-a---          16/02/2026    16:14        8370540 ArikemenoiseIII-03673.jpg
+-a---          16/02/2026    16:14       13595231 ArikemenoiseIII-03682.jpg
+-a---          16/02/2026    16:14       13088628 ArikemenoiseIII-03683.jpg
+-a---          16/02/2026    16:14       16371696 ArikemenoiseIII-03689.jpg
+-a---          16/02/2026    16:14       17177274 ArikemenoiseIII-03690.jpg
+-a---          16/02/2026    16:14        7902646 ArikemenoiseIII-03692.jpg
+-a---          16/02/2026    16:14       11712340 ArikemenoiseIII-03695.jpg
+-a---          16/02/2026    16:14       11569078 ArikemenoiseIII-03696.jpg
+-a---          16/02/2026    16:14       12861208 ArikemenoiseIII-03699.jpg
+-a---          16/02/2026    16:15              0 txt.txt
+
